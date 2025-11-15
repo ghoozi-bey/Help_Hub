@@ -1,0 +1,141 @@
+/* Style global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2 {
+    color: #4CAF50;
+    text-align: center;
+}
+
+/* Conteneur principal pour la page */
+.container {
+    width: 80%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* Formulaire de recherche */
+.recherche {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.recherche form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.recherche label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.recherche input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.recherche button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.recherche button:hover {
+    background-color: #45a049;
+}
+
+/* Affichage des projets */
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.projet {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.projet h2 {
+    font-size: 24px;
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.projet p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.projet a {
+    background-color: #2196F3;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.projet a:hover {
+    background-color: #1E88E5;
+}
+
+/* Bouton "Voir mes dons" et "Déconnexion */
+.voir-mes-dons, .deconnexion {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.voir-mes-dons a, .deconnexion a {
+    background-color: #2196F3;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.voir-mes-dons a:hover, .deconnexion a:hover {
+    background-color: #1E88E5;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    position: relative;
+}

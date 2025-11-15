@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription Responsable Association</title>
+    <link rel="stylesheet" href="inscription.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Inscription Responsable Association</h2>
+        
+        <div id="message">
+            <!-- PHP affichera ici le message -->
+        </div>
+        
+        <form id="registerForm" action="inscription.php" method="POST">
+            <label for="pseudo">Pseudo:</label>
+            <input type="text" id="pseudo" name="pseudo" required>
+            
+            <label for="password">Mot de passe:</label>
+            <input type="password" id="password" name="password" required>
+            
+            <label for="cin">CIN:</label>
+            <input type="text" id="cin" name="cin" required>
+            
+            <label for="id_fiscal">Identifiant Fiscal:</label>
+            <input type="text" id="id_fiscal" name="id_fiscal" required>
+            
+            <label for="nom">Nom:</label>
+            <input type="text" id="nom" name="nom" required>
+            
+            <label for="prenom">Prénom:</label>
+            <input type="text" id="prenom" name="prenom" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="association">Nom de l'Association:</label>
+            <input type="text" id="association" name="association" required>
+            
+            <button type="submit">S'inscrire</button>
+        </form>
+    </div>
+    <script src="inscription.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const params = new URLSearchParams(window.location.search);
+            const message = params.get('message');
+            if (message) {
+                document.getElementById('message').innerHTML = decodeURIComponent(message);
+            }
+        });
+    </script>        
+</body>
+</html>

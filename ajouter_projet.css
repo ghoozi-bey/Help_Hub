@@ -1,0 +1,172 @@
+/* Style global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Barre de navigation */
+nav {
+    width: 100%;
+    background-color: #4CAF50;
+    padding: 15px 0;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #d4f0d2;
+}
+
+/* Titres */
+h1, h2 {
+    color: #4CAF50;
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Conteneur projets */
+.projet {
+    background-color: #fff;
+    width: 80%;
+    max-width: 800px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Texte projet */
+.projet h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.projet p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+/* Formulaires et boutons dans les projets */
+.projet form {
+    display: inline-block;
+    margin: 10px;
+}
+
+.projet button {
+    background-color: #2196F3;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.projet button:hover {
+    background-color: #1E88E5;
+}
+
+/* Bouton de suppression spécifique */
+.projet form button[style] {
+    background-color: #f44336 !important; /* rouge */
+}
+
+.projet form button[style]:hover {
+    background-color: #d32f2f !important;
+}
+
+/* Formulaire ajout projet */
+form#projet-form {
+    background-color: #fff;
+    width: 80%;
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form#projet-form label {
+    font-weight: bold;
+    display: block;
+    margin: 10px 0 5px;
+}
+
+form#projet-form input,
+form#projet-form textarea {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form#projet-form button {
+    width: 90%;
+    background-color: #4CAF50;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 18px;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+form#projet-form button:hover {
+    background-color: #45a049;
+}
+
+/* Zone d'affichage des erreurs */
+#erreurs {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Bouton "Déconnexion */
+.deconnexion {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.deconnexion a {
+    background-color: #2196F3;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.deconnexion a:hover {
+    background-color: #1E88E5;
+}

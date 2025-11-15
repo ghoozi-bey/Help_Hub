@@ -1,0 +1,82 @@
+/* Style global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Titre principal */
+h1 {
+    color: #4CAF50;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Conteneur principal des dons */
+.dons-container {
+    width: 80%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Chaque don */
+.don {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre du projet */
+.don h3 {
+    color: #4CAF50;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Détails du don */
+.details {
+    font-size: 16px;
+}
+
+.details p {
+    margin: 8px 0;
+}
+
+/* Styles spécifiques pour le montant, la date, et la description */
+.montant {
+    font-weight: bold;
+}
+
+.date {
+    color: #555;
+}
+
+.description {
+    margin-top: 10px;
+    color: #666;
+}
+
+/* Lien de retour */
+a {
+    margin-top: 30px;
+    display: inline-block;
+    background-color: #2196F3;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+a:hover {
+    background-color: #1E88E5;
+}
